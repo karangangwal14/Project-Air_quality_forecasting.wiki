@@ -21,7 +21,7 @@
 
 We will test our data with all models then find which one is best
 
-2. Django Rest Framework:
+2. Django Rest Framework:<br>
 To deploy our model into API
 
 3. Front end:
